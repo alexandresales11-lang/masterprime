@@ -1,0 +1,6 @@
+{
+  "name": "Master Prime Estética Automotiva",
+  "description": "Site de alta conversão para Master Prime Estética Automotiva em Jacobina/BA com serviços premium, comparadores antes e depois, depoimentos e agendamento via WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

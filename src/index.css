@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: #07090e;
+    color: #e2e8f0;
+  }
+
+  h1, h2, h3, .font-heading {
+    font-family: 'Outfit', sans-serif;
+  }
+
+  .font-tech {
+    font-family: 'Rajdhani', sans-serif;
+  }
+}
+
+/* Custom Studio Grid & Glow effects */
+.bg-studio-grid {
+  background-size: 40px 40px;
+  background-image: 
+    linear-gradient(to right, rgba(0, 112, 243, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 112, 243, 0.05) 1px, transparent 1px);
+}
+
+.bg-radial-blue {
+  background: radial-gradient(circle at 50% 0%, rgba(0, 112, 243, 0.18) 0%, rgba(7, 9, 14, 0) 70%);
+}
+
+.bg-radial-blue-center {
+  background: radial-gradient(circle at center, rgba(0, 112, 243, 0.15) 0%, rgba(7, 9, 14, 0) 65%);
+}
+
+.glow-blue {
+  box-shadow: 0 0 35px -5px rgba(0, 112, 243, 0.35);
+}
+
+.glow-blue-lg {
+  box-shadow: 0 0 60px -10px rgba(0, 112, 243, 0.5);
+}
+
+.glow-blue-text {
+  text-shadow: 0 0 20px rgba(0, 132, 255, 0.6);
+}
+
+.glow-cyan-text {
+  text-shadow: 0 0 25px rgba(0, 212, 255, 0.5);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #07090e;
+}
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #0070F3;
+}
+
